@@ -1,0 +1,9 @@
+{
+ "rules":{
+  "products":{
+   ".read":true,
+   ".write":"auth != null && auth.uid === 'REPLACE_WITH_ADMIN_UID'",
+   "$productId":{".validate":"newData.hasChildren(['name','category'])"}
+  }
+ }
+}
